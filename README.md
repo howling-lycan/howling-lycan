@@ -1,7 +1,10 @@
 
 <div align="center">
 
+
 ```text
+
+
  **╭── ⋅ ⋅ ── ✩ ( 𓃢‎ ) the moon calls me. ✩ ── ⋅ ⋅ ──╮**
 
 
@@ -10,6 +13,7 @@
 [ non binary, demiboy, aroace ] • [ GMT+8 ] • [ minor / 16 ] • ⚠ static signal detected
 ❝𝖳𝖾𝗅𝗅 𝗆𝖾 𝖨’𝗆 𝖺 𝖻𝖺𝖽 𝗆𝖺𝗇, 𝗄𝗂𝖼𝗄 𝗆𝖾 𝗅𝗂𝗄𝖾 𝖺 𝗌𝗍𝗋𝖺𝗒. ❞ -House of Wolves by MCR
 
+⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 
 
 ▸ CASE FILE // 001
@@ -17,8 +21,14 @@
 ⏾ Species / Form: Werewolf / Proxy - Sleeper
 ╰┈➤ Activity: semi-afk • usually lurking near the bakery
 ╰┈➤ Status: [ c+h is encouraged / boops okay / AFK staring at the void ]
-╰┈➤ Fandoms: Creepypasta • Marble Hornets • Gravity Falls • Black Butler • Dandy’s World.. etc.
+╰┈➤ Main cosplays used: Timothy Wright, Masky, any MCR cosplay, Smile Dog/SMILE.jpg, Tobias Rogers/Ticci Toby, Kagekao, Wolf/Westlyn (creepypasta OC), Fox/Renard (creepypasta OC)
 
+
+▸ CASE FILE // 002
+
+⏾ Music preference: My Chemical Romance, Pierce The Veil, Fall Out Boy, Panic! At the Disco, Three Day Grace, Green Day
+╰┈➤ Hobbies: Drawing, Playing Roblox, Listening to music, Cosplaying
+╰┈➤ Fandoms: Creepypasta • Marble Hornets • EverymanHYBRID • Gravity Falls • Black Butler • Dandy’s World • TDLOSK • NATM • CaW • FAA • AssClass • Spooky Month.. etc.
 
 
 ▸ INTERACTION RULES
@@ -30,7 +40,7 @@
 
 
 
-▸ OPEN CORRUPTED LOG
+▸ OPEN CORRUPTED LOG? [YES.] [NO.]
 
 ★ Discord: @howling.lycan_
 ★ Twitter: @howling_lycan_
