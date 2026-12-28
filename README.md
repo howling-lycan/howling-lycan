@@ -21,14 +21,16 @@
 ⏾ Species / Form: Werewolf / Proxy - Sleeper
 ╰┈➤ Activity: semi-afk • usually lurking near the bakery
 ╰┈➤ Status: [ c+h is encouraged / boops okay / AFK staring at the void ]
-╰┈➤ Main cosplays used: Timothy Wright, Masky, any MCR cosplay, Smile Dog/SMILE.jpg, Tobias Rogers/Ticci Toby, Kagekao, Wolf/Westlyn (creepypasta OC), Fox/Renard (creepypasta OC)
+╰┈➤ Main cosplays used: Timothy Wright, Masky, any MCR cosplay, Smile Dog/SMILE.jpg, 
+Tobias Rogers/Ticci Toby, Kagekao, Wolf/Westlyn (creepypasta OC), Fox/Renard (creepypasta OC)
 
 
 ▸ CASE FILE // 002
 
 ⏾ Music preference: My Chemical Romance, Pierce The Veil, Fall Out Boy, Panic! At the Disco, Three Day Grace, Green Day
 ╰┈➤ Hobbies: Drawing, Playing Roblox, Listening to music, Cosplaying
-╰┈➤ Fandoms: Creepypasta • Marble Hornets • EverymanHYBRID • Gravity Falls • Black Butler • Dandy’s World • TDLOSK • NATM • CaW • FAA • AssClass • Spooky Month.. etc.
+╰┈➤ Fandoms: Creepypasta • Marble Hornets • EverymanHYBRID • Gravity Falls •
+Black Butler • Dandy’s World • TDLOSK • NATM • CaW • FAA • AssClass • Spooky Month.. etc.
 
 
 ▸ INTERACTION RULES
