@@ -18,9 +18,9 @@
 
 ▸ CASE FILE // 001
 
-⏾ Species / Form: Werewolf / Proxy - Sleeper
-╰┈➤ Activity: semi-afk • usually lurking near the bakery
-╰┈➤ Status: [ c+h is encouraged / boops okay / AFK staring at the void ]
+⏾ Species: Werewolf/Lycan - Proxy type: Sleeper
+╰┈➤ Activity: night owl, rarely spotted in daytime • territory near bakery, active
+╰┈➤ Status: [ c+h is encouraged / boops r okay / AFK staring at the void ]
 ╰┈➤ Main cosplays used: Timothy Wright, Masky, any MCR cosplay, Smile Dog/SMILE.jpg, 
 Tobias Rogers/Ticci Toby, Kagekao, Wolf/Westlyn (creepypasta OC), Fox/Renard (creepypasta OC)
 
