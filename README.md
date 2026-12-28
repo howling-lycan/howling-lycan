@@ -3,7 +3,7 @@
 
 ```text
  **╭── ⋅ ⋅ ── ✩ ( 𓃢‎ ) the moon calls me. ✩ ── ⋅ ⋅ ──╮**
-<img width="400" height="225" alt="banner-discord-dark-aesthetic" src="https://github.com/user-attachments/assets/bef70ba5-e237-4b71-a78e-2a25776b9f9b" />
+
 
 ⛧ westlyn “wolf” howlr // werewolf kin  ⛧
 
