@@ -28,9 +28,7 @@
 
 
 
-▸ OPEN CORRUPTED LOG (EXTRA LORE & LINKS)
+▸ OPEN CORRUPTED LOG
 
-★ strawpage: https://westlyn.straw.page/
-★ pronouns.cc: https://pronouns.cc/@howling_lycan
 ★ Discord: @howling.lycan_
 ★ Twitter: @howling_lycan_
