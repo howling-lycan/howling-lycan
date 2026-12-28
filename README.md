@@ -5,7 +5,7 @@
   
 ⛧ westlyn “wolf” howlr // werewolf kin  ⛧
 
-[ he,they,it ] • [ GMT+8 ] • [ minor / 16 ] • ⚠ static signal detected
+[ non binary, demiboy, aroace ] • [ GMT+8 ] • [ minor / 16 ] • ⚠ static signal detected
 ❝𝖳𝖾𝗅𝗅 𝗆𝖾 𝖨’𝗆 𝖺 𝖻𝖺𝖽 𝗆𝖺𝗇, 𝗄𝗂𝖼𝗄 𝗆𝖾 𝗅𝗂𝗄𝖾 𝖺 𝗌𝗍𝗋𝖺𝗒. ❞ -House of Wolves by MCR
 
 ▸ CASE FILE // 001
