@@ -1,48 +1,47 @@
 
-<div align="center">
+<div align="left">
 
 
 ```text
 
+ **╭── ⋅ ⋅ ── ⦻ ( 𓃢‎ ) PROXY CASE FILE #035 . ⦻ ── ⋅ ⋅ ──╮**
 
- **╭── ⋅ ⋅ ── ✩ ( 𓃢‎ ) the moon calls me. ✩ ── ⋅ ⋅ ──╮**
-
-
-⛧ westlyn “wolf” howlr // werewolf kin  ⛧
+⛧ 𝙾𝙱𝙴𝚈 𝚃𝙷𝙴 𝙼𝙰𝚂𝚃𝙴𝚁 // werewolf kin ⛧
 
 [ non binary, demiboy, aroace ] • [ GMT+8 ] • [ minor / 16 ] • ⚠ static signal detected
-❝𝖳𝖾𝗅𝗅 𝗆𝖾 𝖨’𝗆 𝖺 𝖻𝖺𝖽 𝗆𝖺𝗇, 𝗄𝗂𝖼𝗄 𝗆𝖾 𝗅𝗂𝗄𝖾 𝖺 𝗌𝗍𝗋𝖺𝗒. ❞ -House of Wolves by MCR
+❝ 𝖳𝖾𝗅𝗅 𝗆𝖾 𝖨’𝗆 𝖺 𝖻𝖺𝖽 𝗆𝖺𝗇, 𝗄𝗂𝖼𝗄 𝗆𝖾 𝗅𝗂𝗄𝖾 𝖺 𝗌𝗍𝗋𝖺𝗒. ❞ -House of Wolves by MCR
 
 ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 
-
 ▸ CASE FILE // 001
 
-⏾ Species: Werewolf/Lycan - Proxy type: Sleeper
-╰┈➤ Activity: night owl, rarely spotted in daytime • territory near bakery, active
-╰┈➤ Status: [ c+h is encouraged / boops r okay / AFK staring at the void ]
-╰┈➤ Main cosplays used: Timothy Wright, Masky, any MCR cosplay, Smile Dog/SMILE.jpg, 
-Tobias Rogers/Ticci Toby, Kagekao, Wolf/Westlyn (creepypasta OC), Fox/Renard (creepypasta OC)
-
+ ★ FULL NAME: 𝚆𝙴𝚂𝚃𝙻𝚈𝙽 "𝚆𝙾𝙻𝙵" 𝙷𝙾𝚆𝙻𝚁
+ ★ BIRTHDATE: 10/9/2010
+ ★ GENDER: ████████
+ ★ SPECIES: 𝚆𝙴𝚁𝙴𝚆𝙾𝙻𝙵/𝙻𝚈𝙲𝙰𝙽
+ ⦻ PROXY TYPE: 𝚂𝙻𝙴𝙴𝙿𝙴𝚁
+ ⏾ ACTIVITY: 𝙰𝙲𝚃𝙸𝚅𝙴 𝙰𝚃 𝙽𝙸𝙶𝙷𝚃, 𝙻𝚄𝚁𝙺𝚂 𝙽𝙴𝙰𝚁 𝙱𝙰𝙺𝙴𝚁𝚈 OR BRIDGE AREA
+ ⏾ STATUS: 𝙲+𝙷 𝙸𝚂 𝙴𝙽𝙲𝙾𝚄𝚁𝙰𝙶𝙴𝙳/𝙱𝙾𝙾𝙿𝚂 𝙰𝚁𝙴 𝙰𝙿𝙿𝚁𝙴𝙲𝙸𝙰𝚃𝙴𝙳/𝚂𝙴𝙼𝙸-𝙰𝙵𝙺, 𝚂𝚃𝙰𝚁𝙴𝚂 𝙰𝚃 𝚃𝙷𝙴 𝚅𝙾𝙸𝙳
+ ★ MAIN PONIES USED: 𝚃𝚒𝚖𝚘𝚝𝚑𝚢 𝚆𝚛𝚒𝚐𝚑𝚝, 𝙼𝚊𝚜𝚔𝚢, 𝚊𝚗𝚢 𝙼𝙲𝚁 𝚌𝚘𝚜𝚙𝚕𝚊𝚢, 𝚂𝚖𝚒𝚕𝚎 𝙳𝚘𝚐/𝚂𝙼𝙸𝙻𝙴.𝚓𝚙𝚐, 
+𝚃𝚘𝚋𝚒𝚊𝚜 𝚁𝚘𝚐𝚎𝚛𝚜/𝚃𝚒𝚌𝚌𝚒 𝚃𝚘𝚋𝚢, 𝙺𝚊𝚐𝚎𝚔𝚊𝚘, 𝚆𝚘𝚕𝚏/𝚆𝚎𝚜𝚝𝚕𝚢𝚗 (𝚌𝚛𝚎𝚎𝚙𝚢𝚙𝚊𝚜𝚝𝚊 𝙾𝙲), 𝙵𝚘𝚡/𝚁𝚎𝚗𝚊𝚛𝚍 (𝚌𝚛𝚎𝚎𝚙𝚢𝚙𝚊𝚜𝚝𝚊 𝙾𝙲)
 
 ▸ CASE FILE // 002
 
-⏾ Music preference: My Chemical Romance, Pierce The Veil, Fall Out Boy, Panic! At the Disco, Three Day Grace, Green Day
-╰┈➤ Hobbies: Drawing, Playing Roblox, Listening to music, Cosplaying
-╰┈➤ Fandoms: Creepypasta • Marble Hornets • EverymanHYBRID • Gravity Falls •
-Black Butler • Dandy’s World • TDLOSK • NATM • CaW • FAA • AssClass • Spooky Month.. etc.
+♫ MUSIC PREFERANCE: 𝙼𝚢 𝙲𝚑𝚎𝚖𝚒𝚌𝚊𝚕 𝚁𝚘𝚖𝚊𝚗𝚌𝚎, 𝙿𝚒𝚎𝚛𝚌𝚎 𝚃𝚑𝚎 𝚅𝚎𝚒𝚕, 𝙵𝚊𝚕𝚕 𝙾𝚞𝚝 𝙱𝚘𝚢, 𝙿𝚊𝚗𝚒𝚌! 𝙰𝚝 𝚝𝚑𝚎 𝙳𝚒𝚜𝚌𝚘, 𝚃𝚑𝚛𝚎𝚎 𝙳𝚊𝚢 𝙶𝚛𝚊𝚌𝚎, 𝙶𝚛𝚎𝚎𝚗 𝙳𝚊𝚢
+★ HOBBIES: 𝙳𝚛𝚊𝚠𝚒𝚗𝚐, 𝙿𝚕𝚊𝚢𝚒𝚗𝚐 𝚁𝚘𝚋𝚕𝚘𝚡, 𝙻𝚒𝚜𝚝𝚎𝚗𝚒𝚗𝚐 𝚝𝚘 𝚖𝚞𝚜𝚒𝚌, 𝙲𝚘𝚜𝚙𝚕𝚊𝚢𝚒𝚗𝚐
+★ FANDOMS: 𝙲𝚛𝚎𝚎𝚙𝚢𝚙𝚊𝚜𝚝𝚊, 𝙼𝚊𝚛𝚋𝚕𝚎 𝙷𝚘𝚛𝚗𝚎𝚝𝚜, 𝙴𝚟𝚎𝚛𝚢𝚖𝚊𝚗𝙷𝚈𝙱𝚁𝙸𝙳, 𝙶𝚛𝚊𝚟𝚒𝚝𝚢 𝙵𝚊𝚕𝚕𝚜, 
+𝙱𝚕𝚊𝚌𝚔 𝙱𝚞𝚝𝚕𝚎r, 𝙳𝚊𝚗𝚍𝚢’𝚜 𝚆𝚘𝚛𝚕𝚍, 𝚃𝙳𝙻𝙾𝚂𝙺, 𝙽𝙰𝚃𝙼, 𝙲𝚊𝚆, 𝙵𝙰𝙰, 𝙰𝚜𝚜𝙲𝚕𝚊𝚜𝚜, 𝚂𝚙𝚘𝚘𝚔𝚢 𝙼𝚘𝚗𝚝𝚑.. 𝚎𝚝𝚌.
 
+▸ WHAT TO DO IF YOU ENCOUNTER:
 
-▸ INTERACTION RULES
+✓ YES: 𝚌𝚘𝚖𝚙𝚕𝚒𝚖𝚎𝚗𝚝𝚜/𝚌𝚛𝚘𝚠𝚗, 𝚠𝚑𝚒𝚜𝚙𝚎𝚛𝚜, 𝚚𝚞𝚒𝚎𝚝 𝚜𝚒𝚝𝚝𝚒𝚗𝚐, 𝚌𝚘𝚗𝚟𝚎𝚛𝚜𝚊𝚝𝚒𝚘𝚗𝚜
+? ASK FIRST: 𝚏𝚛𝚒𝚎𝚗𝚍 𝚛𝚎𝚚𝚞𝚎𝚜𝚝𝚜, 𝚛𝚘𝚕𝚎𝚙𝚕𝚊𝚢, 𝚊𝚍𝚍𝚒𝚗𝚐 𝚍𝚒𝚜𝚌𝚘𝚛𝚍, 𝚝𝚒𝚔𝚝𝚘𝚔, 𝚝𝚠𝚒𝚝𝚝𝚎𝚛.. 𝚎𝚝𝚌.
+× NO: 𝙱𝚊𝚜𝚒𝚌 𝙳𝙽𝙸 𝚌𝚛𝚒𝚝𝚎𝚛𝚒𝚊, 𝚞𝚗𝚍𝚎𝚛 13
 
-✓ OK: compliments/crown, whispers, quiet sitting, conversations
-? ASK FIRST: friend requests, roleplay, adding discord, tiktok, twitter.. etc.
-× DNI: Basic DNI criteria, under 13
-
-
-
+⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 
 ▸ OPEN CORRUPTED LOG? [YES.] [NO.]
-
 ★ Discord: @howling.lycan_
 ★ Twitter: @howling_lycan_
+
+**╰── ⋅ ⋅ ── ⦻ ( 𓃢‎ ) End of LOG PROXY #035. RETURN TO THE OPERATOR. . ⦻ ── ⋅ ⋅ ──╯**
